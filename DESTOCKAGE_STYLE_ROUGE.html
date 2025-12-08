@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALERTE DÉSTOCKAGE 2025 - Qualiwatt Pro</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --bleu: #1f3fb3;
+  --bleu-fonce:#122770;
+  --vert:#28b463;
+  --jaune:#f9b233;
+  --rouge:#dc2626;
+  --blanc:#ffffff;
+  --gris-clair:#f5f7fb;
+  --gris:#1f2937;
+  --bordure:#e5e7eb;
+}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:var(--blanc);color:var(--gris);line-height:1.6;}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.1);}}
+@keyframes blink{0%,50%,100%{opacity:1;}25%,75%{opacity:0.5;}}
+header{background:linear-gradient(135deg,#1e2c80 0%,#13205c 100%);color:var(--blanc);padding:2.5rem 2rem;text-align:center;box-shadow:0 6px 12px rgba(17,36,120,0.25);border-bottom:4px solid var(--vert);position:relative;overflow:hidden;}
+header::before{content:'⚠️';font-size:80px;position:absolute;top:-20px;right:30px;opacity:0.12;animation:pulse 2s infinite;}
+.header-inner{position:relative;z-index:1;max-width:1200px;margin:0 auto;}
+.logo-badge{display:inline-flex;align-items:center;gap:10px;background:var(--blanc);color:var(--bleu-fonce);padding:0.4rem 0.8rem;border-radius:12px;font-weight:800;font-size:0.9rem;margin-bottom:1rem;border:2px solid var(--vert);}
+.logo-badge img{height:32px;width:auto;}
+header h1{font-size:3rem;font-weight:900;margin-bottom:0.5rem;letter-spacing:-1px;text-shadow:2px 2px 4px rgba(0,0,0,0.3);}
+.subtitle{font-size:1.4rem;font-weight:300;margin-bottom:1rem;}
+.urgency{font-size:1.3rem;font-weight:900;color:var(--jaune);text-transform:uppercase;animation:blink 1.5s infinite;letter-spacing:1px;}
+.container{max-width:1400px;margin:0 auto;padding:2.5rem 2rem;}
+.alert-box{background:linear-gradient(135deg,var(--jaune) 0%,#fbbf24 100%);border:3px solid var(--rouge);padding:2rem;border-radius:8px;margin-bottom:2.5rem;text-align:center;color:var(--bleu-fonce);}
+.alert-box h2{font-size:1.8rem;font-weight:900;margin-bottom:0.5rem;}
+.alert-box p{font-size:1.1rem;font-weight:600;}
+.section{margin-bottom:3.5rem;}
+.section-title{font-size:1.8rem;font-weight:900;color:var(--bleu-fonce);margin-bottom:1.5rem;padding-bottom:0.8rem;border-bottom:3px solid var(--vert);display:inline-block;text-transform:uppercase;letter-spacing:1px;}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;}
+.product-card{background:var(--blanc);border:2px solid var(--bordure);border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);transition:all .3s ease;display:flex;flex-direction:column;position:relative;}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(17,36,120,0.18);border-color:var(--bleu);}
+.product-image{width:100%;height:200px;background:linear-gradient(135deg,#e5e7eb 0%,#d1d5db 100%);display:flex;align-items:center;justify-content:center;border-bottom:2px solid var(--bordure);overflow:hidden;font-size:0.9rem;color:#777;text-align:center;padding:1rem;font-weight:600;}
+.product-image img{width:100%;height:100%;object-fit:cover;}
+.product-content{padding:1.5rem;flex-grow:1;display:flex;flex-direction:column;}
+.product-name{font-size:1.1rem;font-weight:900;color:var(--bleu-fonce);margin-bottom:0.3rem;text-transform:uppercase;letter-spacing:0.5px;}
+.product-ref{font-size:0.8rem;color:#666;margin-bottom:0.8rem;font-weight:600;}
+.product-desc{font-size:0.9rem;color:var(--gris);margin-bottom:1rem;line-height:1.5;}
+.price-section{margin-top:auto;padding-top:1rem;border-top:2px solid var(--bordure);}
+.price-row{display:flex;align-items:baseline;gap:1rem;margin-bottom:0.5rem;}
+.price-public{font-size:0.95rem;color:#999;text-decoration:line-through;font-weight:700;}
+.price-our{font-size:2.2rem;font-weight:900;color:var(--rouge);}
+.price-label{font-size:0.8rem;color:#666;font-weight:600;}
+.comment{margin-top:0.8rem;padding:0.8rem;background:var(--gris-clair);border-left:3px solid var(--rouge);font-size:0.9rem;font-weight:700;color:var(--rouge);text-transform:uppercase;letter-spacing:0.5px;text-align:center;}
+footer{background:var(--bleu-fonce);color:var(--blanc);padding:3rem 2rem;text-align:center;border-top:4px solid var(--vert);}
+footer p{opacity:0.9;font-size:0.95rem;margin-bottom:0.8rem;}
+.contact-section{margin-top:2rem;padding:2rem;background:rgba(15,63,179,0.1);border-radius:8px;border:2px solid var(--vert);}
+.contact-section h3{font-size:1.4rem;font-weight:900;margin-bottom:1rem;}
+.contact-methods{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;}
+.contact-methods a{color:var(--jaune);text-decoration:none;font-weight:900;font-size:1.1rem;}
+.contact-methods a:hover{opacity:0.85;}
+.disclaimer{font-size:0.75rem;opacity:0.8;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.2);}
+@media (max-width:768px){header h1{font-size:2rem;}.products-grid{grid-template-columns:1fr;}.price-our{font-size:1.8rem;}.contact-methods{flex-direction:column;gap:1rem;}}
+@media print{header,.alert-box,.product-card{box-shadow:none;} .product-card{page-break-inside:avoid;}}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="logo-badge"><img src="file:///Users/yohanaboujdid/Downloads/Invoicelogo_logo_QP_small.png" alt="Qualiwatt Pro"> Qualiwatt Pro</div>
+    <h1>⚠️ ALERTE DÉSTOCKAGE ⚠️</h1>
+    <div class="subtitle">Inventaire 2025 = Liquidation MASSIVE</div>
+    <div class="urgency">⏰ C'est maintenant ou jamais ! ⏰</div>
+  </div>
+</header>
+<div class="container">
+  <div class="alert-box">
+    <h2>🔴 Les prix ne BAISSERONT JAMAIS plus bas</h2>
+    <p>Premiers arrivés, premiers servis • Stock très limité • Offre jusqu'à liquidation</p>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">🚀 MICROS INVERTERS</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/DESTOCKAGE/IQ8PLUS.jpg" alt="IQ8PLUS-72"></div>
+        <div class="product-content">
+          <div class="product-name">IQ8PLUS-72</div>
+          <div class="product-ref">Enphase • 340-380W</div>
+          <div class="product-desc">Stockage intégré • 12s min • Monophasé premium</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">199€</span><span class="price-our">69€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/DESTOCKAGE/enphase-iq8hc-72-m-us-600x600-display.png" alt="IQ8HC-72"></div>
+        <div class="product-content">
+          <div class="product-name">IQ8HC-72</div>
+          <div class="product-ref">Enphase • 380W</div>
+          <div class="product-desc">Haut rendement • Triphasé • Très performant</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">289€</span><span class="price-our">109€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/DESTOCKAGE/hoymiles_1000.jpg" alt="HMS-800-2T"></div>
+        <div class="product-content">
+          <div class="product-name">HMS-800-2T</div>
+          <div class="product-ref">Hoymiles • 800W</div>
+          <div class="product-desc">Twin format ultra-compact • Biphasé</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">180€</span><span class="price-our">64€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">🌐 PASSERELLES & GATEWAYS</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/DESTOCKAGE/Enphase-IQ-gateway-standard.png" alt="Envoy-S Standard"></div>
+        <div class="product-content">
+          <div class="product-name">Envoy-S STANDARD</div>
+          <div class="product-ref">Enphase • Passerelle WiFi</div>
+          <div class="product-desc">Monitoring détaillé • Enlighten app • Pro</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">356€</span><span class="price-our">122€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/DESTOCKAGE/Enphase-IQ-gateway-metered.png" alt="Envoy Metered"></div>
+        <div class="product-content">
+          <div class="product-name">ENVOY-METERED</div>
+          <div class="product-ref">Enphase • Passerelle avancée</div>
+          <div class="product-desc">Suivi production • Compteur • Monophasé</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">589€</span><span class="price-our">267€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/DESTOCKAGE/dtu%20pro%20s.jpg" alt="DTU-Pro-S"></div>
+        <div class="product-content">
+          <div class="product-name">DTU-Pro-S</div>
+          <div class="product-ref">Hoymiles • Passerelle WiFi</div>
+          <div class="product-desc">Monitoring intelligent • Hoymiles connect</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">298€</span><span class="price-our">109€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">🇫🇷 COFFRETS AC ENPHASE - MARQUE FRANÇAISE</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/coffret-de-protection-ac-60-kw-triphase.jpeg" alt="Coffret 1 relais"></div>
+        <div class="product-content">
+          <div class="product-name">Coffret 1 Relais</div>
+          <div class="product-ref">AC Protection • Monophasé simple</div>
+          <div class="product-desc">Protection AC • Qualité française • Norme</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">289€</span><span class="price-our">97€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/coffret-de-protection-ac-60-kw-triphase.jpeg" alt="Coffret 2 relais"></div>
+        <div class="product-content">
+          <div class="product-name">Coffret 2 Relais</div>
+          <div class="product-ref">AC Protection • Biphasé</div>
+          <div class="product-desc">Protection double • Made in France • Pro</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">478€</span><span class="price-our">161€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/coffret-de-protection-ac-60-kw-triphase.jpeg" alt="Coffret 3 relais"></div>
+        <div class="product-content">
+          <div class="product-name">Coffret 3 Relais</div>
+          <div class="product-ref">AC Protection • Triphasé</div>
+          <div class="product-desc">Protection triple • Triphasé • Collectif</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">595€</span><span class="price-our">199€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image"><img src="file:///Users/yohanaboujdid/Downloads/coffret-de-protection-ac-60-kw-triphase.jpeg" alt="Coffret 9-12K tri 3 relais"></div>
+        <div class="product-content">
+          <div class="product-name">Coffret 9-12K Tri 3 Relais</div>
+          <div class="product-ref">AC Protection • Triphasé pro</div>
+          <div class="product-desc">9-12 kW triphasé • 3 relais • Industrial</div>
+          <div class="price-section">
+            <div class="price-row"><span class="price-public">835€</span><span class="price-our">279€ HT</span></div>
+            <div class="price-label">Prix spécial déstockage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p><strong>QUALIWATT PRO</strong></p>
+  <p>Distributeur agréé Enphase & Hoymiles</p>
+  <p>Spécialiste du microinvertisseur pour professionnels du photovoltaïque</p>
+  <div class="contact-section">
+    <h3>⚡ COMMANDEZ MAINTENANT ⚡</h3>
+    <div class="contact-methods">
+      <a href="tel:+33777227434">📞 +33 7 77 22 74 34</a>
+      <a href="mailto:service.client@qualiwatt.pro">📧 service.client@qualiwatt.pro</a>
+    </div>
+  </div>
+  <div class="disclaimer">
+    Offre B2B réservée aux professionnels du photovoltaïque • Prix HT • Offres valables dans la limite des stocks disponibles • Remplace les commentaires image par tes visuels produits (fichiers locaux ou URLs).
+  </div>
+</footer>
+</body>
+</html>

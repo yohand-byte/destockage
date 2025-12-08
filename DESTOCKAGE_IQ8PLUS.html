@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Déstockage Premium Enphase IQ8+ - Qualiwatt Pro</title>
+<style>
+:root{
+  --bg:#f5fbff;
+  --panel:#ffffff;
+  --primary:#0ea5e9;
+  --primary-dark:#0284c7;
+  --accent:#22c55e;
+  --accent-dark:#16a34a;
+  --text:#0f172a;
+  --muted:#64748b;
+  --shadow:0 16px 40px rgba(12, 76, 126, 0.12);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+.container{
+  max-width:740px;
+  margin:28px auto;
+  background:var(--panel);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.header{
+  background:linear-gradient(135deg,#e0f7ff 0%,#c7f9e8 100%);
+  padding:40px 32px;
+  text-align:center;
+  border-bottom:4px solid var(--primary);
+}
+.header h1{font-size:32px;font-weight:900;color:var(--primary-dark);letter-spacing:-0.3px;margin-bottom:8px;}
+.header-subtitle{font-size:15px;font-weight:800;color:#0b8ad2;margin-bottom:6px;}
+.header-subtext{font-size:13px;color:var(--muted);}
+.content{padding:32px 30px;}
+.greeting{font-size:15px;font-weight:800;margin-bottom:14px;}
+.intro{font-size:14px;color:#334155;line-height:1.8;margin-bottom:22px;}
+.intro strong{color:var(--primary-dark);}
+.product-image{
+  width:100%;border-radius:12px;margin:18px 0;
+  border:2px solid #e2f3ff;box-shadow:0 10px 26px rgba(2,132,199,0.16);
+}
+.product-caption{text-align:center;font-size:11px;color:#6b7280;font-style:italic;margin-bottom:18px;}
+.pricing-box{
+  background:#ecfdf3;
+  border:2px solid var(--accent);
+  border-radius:12px;
+  padding:30px 26px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(22,163,74,0.18);
+  margin:24px 0;
+}
+.price-label{font-size:11px;color:var(--text);font-weight:800;letter-spacing:1.1px;margin-bottom:10px;}
+.price-main{font-size:62px;color:var(--accent-dark);font-weight:900;line-height:1;}
+.price-unit{font-size:16px;color:#1e293b;font-weight:700;margin-bottom:18px;}
+.price-comparison{
+  background:#e0f2ff;
+  border:2px solid #bfdbfe;
+  padding:18px;
+  border-radius:10px;
+  margin:18px 0;
+}
+.price-normal-label{font-size:10px;color:#0f172a;text-transform:uppercase;letter-spacing:0.8px;font-weight:700;margin-bottom:6px;}
+.price-normal{text-decoration:line-through;color:#6b7280;font-size:17px;font-weight:800;display:block;margin-bottom:10px;}
+.price-save{color:var(--primary-dark);font-weight:900;font-size:24px;}
+.price-urgency{font-size:13px;color:#166534;font-weight:800;border-top:2px solid rgba(22,163,74,0.2);padding-top:12px;margin-top:12px;}
+.urgency-banner{
+  background:#f0f9ff;
+  border-left:4px solid var(--primary);
+  border-right:4px solid var(--primary);
+  padding:14px 16px;
+  border-radius:10px;
+  text-align:center;
+  margin:22px 0;
+}
+.urgency-banner strong{color:#075985;font-size:13px;font-weight:900;}
+.urgency-text{font-size:11px;color:#1e293b;margin-top:6px;font-weight:600;}
+.benefits-section h3{font-size:15px;color:var(--text);margin:24px 0 14px;font-weight:900;}
+.benefits-grid{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0 8px;
+}
+.benefit-item{
+  background:#f8fafc;
+  padding:14px;
+  border:1px solid #e2e8f0;
+  border-radius:10px;
+}
+.benefit-icon{font-size:20px;margin-bottom:4px;}
+.benefit-title{font-size:12px;color:var(--text);font-weight:800;margin-bottom:2px;}
+.benefit-desc{font-size:11px;color:#6b7280;line-height:1.4;}
+.specs-highlight{
+  background:#f7fbff;
+  border:2px solid #e2e8f0;
+  padding:22px;
+  border-radius:10px;
+  margin:20px 0;
+}
+.specs-title{font-size:12px;color:var(--text);font-weight:800;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:14px;text-align:center;}
+.spec-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #e2e8f0;font-size:12px;}
+.spec-row:last-child{border-bottom:none;}
+.spec-label{color:#6b7280;font-weight:700;}
+.spec-value{color:var(--primary-dark);font-weight:900;}
+.guarantee-box{
+  background:#ecfdf5;
+  border-left:4px solid var(--accent);
+  padding:18px;
+  border-radius:10px;
+  margin:20px 0;
+}
+.guarantee-title{font-size:13px;color:var(--accent-dark);font-weight:900;margin-bottom:6px;}
+.guarantee-text{font-size:12px;color:#334155;line-height:1.7;}
+.cta-container{text-align:center;margin:30px 0 22px;}
+.cta-button{
+  display:inline-block;
+  background:var(--primary);
+  color:#08152e;
+  padding:14px 46px;
+  border-radius:12px;
+  font-weight:900;
+  font-size:14px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  text-decoration:none;
+  box-shadow:0 12px 30px rgba(14,165,233,0.28);
+  transition:all .2s ease;
+  border:2px solid transparent;
+}
+.cta-button:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(14,165,233,0.38);}
+.cta-subtext{font-size:11px;color:#6b7280;margin-top:12px;font-weight:600;}
+.footer{
+  background:#f8fafc;
+  padding:26px 22px;
+  text-align:center;
+  color:#475569;
+  font-size:11px;
+  border-top:2px solid #e2e8f0;
+}
+.footer-contact-line{font-size:12px;margin:6px 0;font-weight:800;color:#0f172a;}
+.footer-divider{color:#cbd5e1;margin:0 8px;}
+.social-links{margin:16px 0;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;}
+.social-links a{color:#0f5a9d;text-decoration:none;font-weight:700;font-size:11px;}
+.footer-legal{font-size:10px;color:#64748b;margin-top:18px;line-height:1.8;border-top:1px solid #e2e8f0;padding-top:14px;}
+.footer-legal strong{color:#0f172a;font-weight:900;}
+.footer-legal a{color:#0f5a9d;text-decoration:none;}
+@media (max-width:640px){
+  .content{padding:24px 18px;}
+  .header{padding:30px 22px;}
+  .header h1{font-size:26px;}
+  .benefits-grid{grid-template-columns:1fr;}
+  .price-main{font-size:48px;}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>DÉSTOCKAGE PREMIUM</h1>
+    <p class="header-subtitle">Enphase IQ8+ Microinverter</p>
+    <p class="header-subtext">Technologie mondiale à prix exceptionnel • Stock limité</p>
+  </div>
+
+  <div class="content">
+    <p class="greeting">Bienvenue,</p>
+    <p class="intro">
+      Chez Qualiwatt Pro, nous vous proposons une opportunité exclusive : <strong>déstockage des micro-onduleurs Enphase IQ8+</strong>, la technologie de référence mondiale en microconversion photovoltaïque. Une occasion rare d'accéder à la haute performance Enphase à un tarif exceptionnel.
+    </p>
+
+    <img src="https://dummyimage.com/800x420/0ea5e9/ffffff&text=Enphase+IQ8%2B" alt="Micro-onduleur Enphase IQ8+" class="product-image">
+    <p class="product-caption">Micro-onduleurs Enphase IQ8+ - Technologie brevetée haute performance</p>
+
+    <div class="pricing-box">
+      <div class="price-label">PRIX DÉSTOCKAGE QUALIWATT PRO</div>
+      <div class="price-main">79 €</div>
+      <div class="price-unit">HT par unité</div>
+      <div class="price-comparison">
+        <div class="price-normal-label">Prix normal marché :</div>
+        <span class="price-normal">110-150€ HT</span>
+        <span class="price-save">✓ Économie : -50% minimum</span>
+      </div>
+      <div class="price-urgency">⚡ Stock limité - Premiers arrivés, premiers servis</div>
+    </div>
+
+    <div class="urgency-banner">
+      <strong>⚠️ ALERTE STOCK</strong>
+      <div class="urgency-text">
+        Quantités limitées • Prix dégressif selon volume<br>
+        Cette opportunité ne durera pas longtemps
+      </div>
+    </div>
+
+    <div class="benefits-section">
+      <h3>Pourquoi l'IQ8+ est LE choix ?</h3>
+      <div class="benefits-grid">
+        <div class="benefit-item"><div class="benefit-icon">🏆</div><div class="benefit-title">N°1 mondiale</div><div class="benefit-desc">Référence industrie fiabilité</div></div>
+        <div class="benefit-item"><div class="benefit-icon">⚡</div><div class="benefit-title">Performance max</div><div class="benefit-desc">97,9% efficacité</div></div>
+        <div class="benefit-item"><div class="benefit-icon">🔒</div><div class="benefit-title">25 ans garantie</div><div class="benefit-desc">Couverture complète</div></div>
+        <div class="benefit-item"><div class="benefit-icon">📦</div><div class="benefit-title">Installation simple</div><div class="benefit-desc">MC4 intégrés</div></div>
+        <div class="benefit-item"><div class="benefit-icon">✅</div><div class="benefit-title">Burst Mode</div><div class="benefit-desc">Production optimale</div></div>
+        <div class="benefit-item"><div class="benefit-icon">🛡️</div><div class="benefit-title">Fiabilité testée</div><div class="benefit-desc">+1M heures test</div></div>
+      </div>
+    </div>
+
+    <div class="specs-highlight">
+      <div class="specs-title">Spécifications essentielles</div>
+      <div class="spec-row"><span class="spec-label">Puissance nominale</span><span class="spec-value">290 W</span></div>
+      <div class="spec-row"><span class="spec-label">Puissance d'entrée max</span><span class="spec-value">440+ W</span></div>
+      <div class="spec-row"><span class="spec-label">Efficacité maximale</span><span class="spec-value">97,9%</span></div>
+      <div class="spec-row"><span class="spec-label">Tension d'entrée</span><span class="spec-value">16-60 V</span></div>
+      <div class="spec-row"><span class="spec-label">IP Protection</span><span class="spec-value">IP67 (étanche)</span></div>
+      <div class="spec-row"><span class="spec-label">Poids</span><span class="spec-value">1,1 kg</span></div>
+    </div>
+
+    <div class="guarantee-box">
+      <div class="guarantee-title">✓ GARANTIE 25 ANS ENPHASE</div>
+      <div class="guarantee-text">
+        Chaque IQ8+ bénéficie de la garantie constructeur Enphase de 25 ans. Protection maximale de votre investissement avec support technique mondial inclus.
+      </div>
+    </div>
+
+    <div class="cta-container">
+      <a class="cta-button" href="https://qualiwatt.pro/account/register">COMMANDER MAINTENANT</a>
+      <p class="cta-subtext">Stock limité • Livraison rapide<br>Tarif HT • Gros volume = dégressif</p>
+    </div>
+
+    <p style="text-align:center;font-size:12px;color:#0f172a;margin:22px 0;font-weight:700;">
+      <strong>Gros volume ou questions ?</strong><br>
+      Appelez directement : <strong>07 77 22 74 34</strong><br>
+      <span style="font-size:10px;color:#64748b;">Disponible 6j/7 • Tarif négociable selon quantité</span>
+    </p>
+
+    <div style="background:#f0fdf4;padding:18px;margin:22px 0;border-radius:6px;font-size:10px;color:#64748b;line-height:1.8;border-left:4px solid #10b981;">
+      <strong style="color:#0f172a;display:block;margin-bottom:10px;">✓ CONDITIONS DÉSTOCKAGE QUALIWATT PRO</strong>
+      Produit neuf Enphase • Emballage d'origine • Certification CE complète • Compatible 54-72 cellules • Support technique Enphase Cloud • Firmware mises à jour automatiques • Vente installateurs RGE agréés
+    </div>
+
+    <p style="text-align:center;margin:28px 0;font-size:13px;">
+      <strong style="color:#0f172a;">Réservez vos unités dès maintenant.</strong><br>
+      <span style="font-size:11px;color:#64748b;">Le stock ne sera pas reconstitué à ce prix.</span>
+    </p>
+  </div>
+
+  <div class="footer">
+    <div class="footer-contact-line">Qualiwatt Pro <span class="footer-divider">•</span> 07 77 22 74 34 <span class="footer-divider">•</span> service.client@qualiwatt.pro</div>
+    <div class="social-links">
+      <a href="https://twitter.com/quali_watt">Twitter</a>
+      <a href="https://www.facebook.com/qualiwatt.france">Facebook</a>
+      <a href="https://www.instagram.com/qualiwatt/">Instagram</a>
+      <a href="https://fr.linkedin.com/company/quali-watt">LinkedIn</a>
+      <a href="https://www.youtube.com/@qualiwatt">YouTube</a>
+    </div>
+    <div class="footer-legal">
+      <strong>© 2025, Qualiwatt Pro</strong> - all rights reserved.<br>
+      <a href="https://qualiwatt.pro/">https://qualiwatt.pro</a><br><br>
+      <a href="https://qualiwatt.pro/policies/terms-of-service">Conditions de service</a> •
+      <a href="https://qualiwatt.pro/policies/legal-notice">Mentions légales</a><br><br>
+      <strong>Offre B2B réservée aux installateurs RGE et distributeurs agréés.</strong>
+    </div>
+  </div>
+</div>
+</body>
+</html>
